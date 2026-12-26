@@ -1,0 +1,11 @@
+{
+  "name": "realestate-backend",
+  "version": "1.0.0",
+  "description": "Golang MongoDB Backend API for Real Estate Rental",
+  "main": "cmd/api/main.go",
+  "scripts": {
+    "dev": ".\\app.exe",
+    "start": ".\\app.exe",
+    "build": "go build -o app.exe ./cmd/api"
+  }
+}
